@@ -18,3 +18,6 @@ function changeBackgroundColor() {
 // Event listeners for buttons
 document.getElementById("welcomeButton").addEventListener("click", toggleWelcomeMessage);
 document.getElementById("colorButton").addEventListener("click", changeBackgroundColor);
+
+// Keep the footer year current
+document.getElementById("year").textContent = new Date().getFullYear();
